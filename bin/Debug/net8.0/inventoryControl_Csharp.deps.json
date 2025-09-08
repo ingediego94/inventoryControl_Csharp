@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "inventoryControl_Csharp/1.0.0": {
+        "runtime": {
+          "inventoryControl_Csharp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "inventoryControl_Csharp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+F:\Programacion\RIWI\inventoryControl_Csharp\bin\Debug\net8.0\inventoryControl_Csharp.exe
+F:\Programacion\RIWI\inventoryControl_Csharp\bin\Debug\net8.0\inventoryControl_Csharp.deps.json
+F:\Programacion\RIWI\inventoryControl_Csharp\bin\Debug\net8.0\inventoryControl_Csharp.runtimeconfig.json
+F:\Programacion\RIWI\inventoryControl_Csharp\bin\Debug\net8.0\inventoryControl_Csharp.dll
+F:\Programacion\RIWI\inventoryControl_Csharp\bin\Debug\net8.0\inventoryControl_Csharp.pdb
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\inventoryControl_Csharp.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\inventoryControl_Csharp.AssemblyInfoInputs.cache
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\inventoryControl_Csharp.AssemblyInfo.cs
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\inventoryControl_Csharp.csproj.CoreCompileInputs.cache
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\inventoryControl_Csharp.dll
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\refint\inventoryControl_Csharp.dll
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\inventoryControl_Csharp.pdb
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\inventoryControl_Csharp.genruntimeconfig.cache
+F:\Programacion\RIWI\inventoryControl_Csharp\obj\Debug\net8.0\ref\inventoryControl_Csharp.dll
